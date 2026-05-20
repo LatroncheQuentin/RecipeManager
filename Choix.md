@@ -26,6 +26,9 @@ La création de recette fermait la popup sans ouvrir le formulaire. Le problème
 
 Une deuxième difficulté venait du chargement des recettes dans un dossier : la collecte des sous-dossiers bloquait celle des recettes. La solution a été de gérer des jobs séparés pour les dossiers, les recettes et la recherche.
 
+Une autre difficulté venait de l'intégration de room avec ksp qui posait problème a cause de version dans un premier temps il a fallut que j'ajoute directement la bonne version dans libs.version.toml et il a aussi fallu que j'ajoute cette ligne : android.disallowKotlinSourceSets=false dans gradle.properties car KSP essayer d’ajouter ses sources via kotlin.sourceSets, ce qui est interdit dans ton setup Android récent.
+
 ## Avec plus de temps
 
-J'ajouterais une édition plus complète avec validation des champs, une confirmation avant suppression, des tests instrumentés Compose et une meilleure organisation visuelle des ingrédients sous forme de liste.
+J'ajouterais une édition plus complète avec validation des champs, une confirmation avant suppression, des tests instrumentés Compose et une meilleure organisation visuelle des ingrédients sous forme de liste. J'améliorerai aussi le style golbal de l'application car actuellement il est tres basique et j'améliorerai le tri des recettes pour que cela se fasse automatiquement par catégorie (en utilisant l'IA par exemple) et ainsi se passer de la creation de dossier et sous dossier car elles seraient automatiquement trié
+je rajouterai aussi une fonctionnalité pour prévoir ses repas de la semaine cela permettrait d'afficher toutes les recettes que tu feras pendant la semaine et générerai une liste de course pour la semaine
